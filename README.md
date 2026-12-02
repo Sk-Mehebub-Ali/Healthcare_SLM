@@ -1,6 +1,6 @@
 # HealthSLM: Offline Clinical Documentation Assistant for Indian Healthcare
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python) ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi) ![Ollama](https://img.shields.io/badge/Ollama-Local_GGUF-black) ![Model](https://img.shields.io/badge/Model-Qwen2.5--1.5B--Instruct-purple) ![Privacy](https://img.shields.io/badge/Privacy-100%25_Offline_%7C_DPDP_Aligned-green) ![License](https://img.shields.io/badge/License-Apache_2.0-lightgrey)
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)  ![Ollama](https://img.shields.io/badge/Ollama-Local_GGUF-black) ![Model](https://img.shields.io/badge/Model-Qwen2.5--1.5B--Instruct-purple) ![Privacy](https://img.shields.io/badge/Privacy-100%25_Offline_%7C_DPDP_Aligned-green) ![License](https://img.shields.io/badge/License-Apache_2.0-lightgrey)
 
 **HealthSLM** is an offline, edge-deployable clinical documentation assistant designed for Indian outpatient (OPD) and inpatient (IPD) workflows. Powered by a QLoRA fine-tuned **`Qwen2.5-1.5B-Instruct`** (`Q4_K_M` GGUF, \~1 GB) wrapped in a deterministic Python safety guardrail, it expands Indian medical shorthand and simplifies complex discharge instructions into plain English—with **zero external network calls** and **zero Protected Health Information (PHI) egress**.
 
