@@ -1,0 +1,101 @@
+abbrev,gold,pred,match
+FEN,fenoterol,furosemide,False
+CTC,chlortetracycline,chlorotetracycline,False
+ADs,antidepressants,antidepressants,True
+MR,median raphe,medulla rubra,False
+Pr,pregnant,pregnant,True
+AD,autonomic dysreflexia,autonomic dysfunction,False
+GE,gastric emptying,gastric emptying,True
+BB,brain,brain,True
+PCP,pneumococcal capsular polysaccharide,pneumococcal,False
+ALP,alkaline,alkaline,True
+CR,cardiorespiratory,cardiopulmonary,False
+EC,energy charge,energy charge,True
+AC,affinity chromatography,activated charcoal,False
+CBF,cerebral,cerebral,True
+ON,onset,onset,True
+PRS,plasma renin substrate,plasma renin activity,False
+ON,onset,onset,True
+DS,depressive symptoms,depressed state,False
+SD,stable,stable,True
+PL,polyllysine,polylysine,False
+AS,active,acute,False
+UC,umbilical cord,umbilical cord,True
+CSs,corticosteroids,corticosteroid treatments,False
+FW,freshwater,freshwater,True
+AQ,aqueous,aqueous,True
+PMs,plasma membranes,plasma membranes,True
+DRCs,doseresponse curves,doseresponse curves,True
+SS,serum,serum,True
+rb,rabbit,rabbit,True
+AS,active,active,True
+exp,experimental,experimental,True
+ZE,zollingerellison,zollingerellison,True
+BB,brain,blood,False
+Dex,dextranase,dextran,False
+RR,recovery room,recovery,False
+Ah,aryl hydrocarbon,alkaline,False
+ALP,alkaline,alkaline,True
+AS,active,active,True
+CE,central,central,True
+PB,phosphate buffer,protein binding,False
+PAR,paracetamol,paracetamol,True
+SD,stable,stable,True
+exp,experimental,experimental,True
+F0,fusion,free,False
+PEA,phenethylamine,phenylephrine,False
+REF,reference,reference,True
+i.t.,injection,injection,True
+CR,completely,complete,False
+dsDNA,doublestranded,doublestranded,True
+UCA,urocanic acid,uracil racemase,False
+ICM,ischemic,ischemic,True
+PHA,phaseolus vulgaris,pea,False
+sm,smokers,smoking,False
+VA,visual acuity,visual acuity,True
+PB,phosphate buffer,phosphate buffer,True
+PNE,plasma norepinephrine,plasma neuropeptides,False
+SP,systolic pressure,serumpropertyparams,False
+AS,active,active,True
+HCl,hydrochloric acid,hydrochloric acid,True
+PC,plasma concentrations,plasma concentration,False
+NT,neutralization,nitrogenous,False
+PS,psoriasis,psoriasis,True
+UC,ultracentrifugation,ultracentrifugation,True
+SAR,seasonal allergic rhinitis,seasonal allergic rhinitis,True
+SS,serum,serum,True
+Pyr,pyruvate,pyruvate,True
+SAS,surfaceactive substances,sodium acetate,False
+AD,adult,adult,True
+Az,areas,area,False
+PE,pericardial effusion,pericardial effusion,True
+BB,brain,brain,True
+ERP,effective,effective,True
+HT,hormone therapy,thyroidectomy,False
+RF,respiratory frequency,rectal temperature,False
+GLC,gasliquid chromatography,gasliquid chromatography,True
+HA,hemolytic anemia,hemolytic anaemia,False
+Pyr,pyruvate,pyruvate,True
+Pyr,pyruvate,pyruvate,True
+FI,fluorescence intensity,fluorescence intensity,True
+TB,total body,tubular fluid,False
+EC,enriched,endoplasmic reticulum,False
+NO,nodes,nodes,True
+PCs,penicillins,polyacrylic acid,False
+GE,gastroesophageal,gastroesophageal,True
+PCA,parietal cell,parietal,False
+WR,walter reed,warren,False
+gl,glucose,growth limiting,False
+gl,glucose,glucose,True
+BA,bioavailability,bioavailability,True
+HR,heart,heart,True
+AL,ad lib,alcohol,False
+AP,apomorphine,apomorphine,True
+Arg,arginine,arginine,True
+ERP,effective,effective,True
+PT,proximal,prosthetic,False
+CLL,chronic lymphocytic,chronic lymphocytic leukemia,False
+SS,serum,serum,True
+PRM,primidone,prescription,False
+UC,ultracentrifugation,ultrafiltration,False
+sec,secretory,secretory,True
